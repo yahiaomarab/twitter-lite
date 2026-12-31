@@ -59,14 +59,14 @@ class UsersScreen extends StatelessWidget {
               children: [
                 Text(
                   '${model.name}',
-                  style: Theme.of(context).textTheme.bodyText1,
+                  style: Theme.of(context).textTheme.bodyLarge,
                 ),
                 const SizedBox(
                   height: 5,
                 ),
                 Text(
                   '${model.bio}',
-                  style: Theme.of(context).textTheme.caption,
+                  style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],
             ),

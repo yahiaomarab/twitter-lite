@@ -113,7 +113,7 @@ Widget buildPostItem(PostModel model, context, index) {
                         children: [
                           Text(
                             '${model.name}',
-                            style: Theme.of(context).textTheme.subtitle2,
+                            style: Theme.of(context).textTheme.titleSmall,
                           ),
                           const SizedBox(
                             width: 5,
@@ -127,7 +127,7 @@ Widget buildPostItem(PostModel model, context, index) {
                       ),
                       Text(
                         '${model.date}',
-                        style: Theme.of(context).textTheme.caption,
+                        style: Theme.of(context).textTheme.bodySmall,
                       ),
                     ],
                   ),
@@ -143,7 +143,7 @@ Widget buildPostItem(PostModel model, context, index) {
           if (model.postText != '')
            Text(
             '${model.postText}',
-            style: Theme.of(context).textTheme.bodyText1,
+            style: Theme.of(context).textTheme.bodyLarge,
           ),
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 8.0),
@@ -202,7 +202,7 @@ Widget buildPostItem(PostModel model, context, index) {
                       '${SocialCubit.get(context).likes[index]}',
                       style: Theme.of(context)
                           .textTheme
-                          .caption!
+                          .bodySmall!
                           .copyWith(fontSize: 16),
                     ),
                   ],
@@ -226,7 +226,7 @@ Widget buildPostItem(PostModel model, context, index) {
                       'Comments',
                       style: Theme.of(context)
                           .textTheme
-                          .caption!
+                          .bodySmall!
                           .copyWith(fontSize: 16),
                     )
                   ],
@@ -267,7 +267,7 @@ Widget buildPostItem(PostModel model, context, index) {
                     'Write a Comment...',
                     style: Theme.of(context)
                         .textTheme
-                        .caption!
+                        .bodySmall!
                         .copyWith(fontSize: 16),
                   ),
                 ],

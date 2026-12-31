@@ -48,7 +48,7 @@ class LoginScreen extends StatelessWidget {
                           'LOGIN.',
                           style: Theme.of(context)
                               .textTheme
-                              .headline3!
+                              .displaySmall!
                               .copyWith(color: textColor),
                         ),
                         const SizedBox(
@@ -67,7 +67,7 @@ class LoginScreen extends StatelessWidget {
                         Text(
                           "Let's Start our Journey, around the world !",
                           style:
-                              Theme.of(context).textTheme.headline5!.copyWith(
+                              Theme.of(context).textTheme.headlineSmall!.copyWith(
                                     color: Colors.grey[500],
                                   ),
                         ),

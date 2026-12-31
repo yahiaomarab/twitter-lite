@@ -48,7 +48,7 @@ class SignupScreen extends StatelessWidget {
                           'Signup',
                           style: Theme.of(context)
                               .textTheme
-                              .headline3!
+                              .displaySmall!
                               .copyWith(color: textColor),
                         ),
                         const SizedBox(
@@ -57,7 +57,7 @@ class SignupScreen extends StatelessWidget {
                         Text(
                           'Register to be with our family !',
                           style:
-                              Theme.of(context).textTheme.headline5!.copyWith(
+                              Theme.of(context).textTheme.headlineSmall!.copyWith(
                                     color: Colors.grey[500],
                                   ),
                         ),

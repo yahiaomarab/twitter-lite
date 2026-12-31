@@ -111,7 +111,7 @@ class ProfileSettingsScreen extends StatelessWidget {
                   '${userModel.name}',
                   style: Theme.of(context)
                       .textTheme
-                      .bodyText1!
+                      .bodyLarge!
                       .copyWith(fontSize: 24),
                 ),
                 Text(
@@ -119,7 +119,7 @@ class ProfileSettingsScreen extends StatelessWidget {
                   maxLines: 3,
                   style: Theme.of(context)
                       .textTheme
-                      .caption!
+                      .bodySmall!
                       .copyWith(fontSize: 16),
                 ),
                 Padding(
@@ -135,14 +135,14 @@ class ProfileSettingsScreen extends StatelessWidget {
                                 'Homies',
                                 style: Theme.of(context)
                                     .textTheme
-                                    .caption!
+                                    .bodySmall!
                                     .copyWith(fontSize: 18),
                               ),
                               Text(
                                 '${SocialCubit.get(context).followers}',
                                 style: Theme.of(context)
                                     .textTheme
-                                    .bodyText1!
+                                    .bodyLarge!
                                     .copyWith(fontSize: 18),
                               ),
                             ],

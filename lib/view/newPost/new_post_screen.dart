@@ -86,7 +86,7 @@ class NewPostScreen extends StatelessWidget {
                             ),
                             Text(
                               'Public',
-                              style: Theme.of(context).textTheme.caption,
+                              style: Theme.of(context).textTheme.bodySmall,
                             ),
                           ],
                         ),

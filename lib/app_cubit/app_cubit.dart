@@ -27,6 +27,7 @@ class SocialCubit extends Cubit<SocialStates> {
   UserModel? userModel;
 
   void getUserData() {
+    if (uId.isEmpty) return; // not signed in yet
     emit(SocialGetUserLoadingState());
     FirebaseFirestore.instance.collection('users').doc(uId).get().then((value) {
       userModel = UserModel.fromJson(value.data());
@@ -248,6 +249,7 @@ class SocialCubit extends Cubit<SocialStates> {
   List<int> commentsSum = [];
 
   void getPosts() {
+    if (uId.isEmpty) return; // not signed in yet
     posts = [];
     likes = [];
     FirebaseFirestore.instance.collection('posts').get().then((value) {

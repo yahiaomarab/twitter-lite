@@ -85,7 +85,7 @@ class UserScreen extends StatelessWidget {
                     model.name!,
                     style: Theme.of(context)
                         .textTheme
-                        .bodyText1!
+                        .bodyLarge!
                         .copyWith(fontSize: 24),
                   ),
                   Text(
@@ -93,7 +93,7 @@ class UserScreen extends StatelessWidget {
                     maxLines: 3,
                     style: Theme.of(context)
                         .textTheme
-                        .caption!
+                        .bodySmall!
                         .copyWith(fontSize: 16),
                   ),
                   Padding(
@@ -109,14 +109,14 @@ class UserScreen extends StatelessWidget {
                                   'followers',
                                   style: Theme.of(context)
                                       .textTheme
-                                      .caption!
+                                      .bodySmall!
                                       .copyWith(fontSize: 18),
                                 ),
                                 Text(
                                   "${SocialCubit.get(context).followers}",
                                   style: Theme.of(context)
                                       .textTheme
-                                      .bodyText1!
+                                      .bodyLarge!
                                       .copyWith(fontSize: 18),
                                 ),
                               ],
@@ -241,7 +241,7 @@ Widget buildSomeonePostItem(PostModel model, context, index) => Card(
                         ),
                         Text(
                           '${model.date}',
-                          style: Theme.of(context).textTheme.caption,
+                          style: Theme.of(context).textTheme.bodySmall,
                         ),
                       ],
                     ),
@@ -257,7 +257,7 @@ Widget buildSomeonePostItem(PostModel model, context, index) => Card(
             if (model.postText != '')
               Text(
               '${model.postText}',
-              style: Theme.of(context).textTheme.bodyText1,
+              style: Theme.of(context).textTheme.bodyLarge,
             ),
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 8.0),
@@ -307,7 +307,7 @@ Widget buildSomeonePostItem(PostModel model, context, index) => Card(
                         '${SocialCubit.get(context).someoneLikes[index]}',
                         style: Theme.of(context)
                             .textTheme
-                            .caption!
+                            .bodySmall!
                             .copyWith(fontSize: 16),
                       )
                     ],
@@ -331,7 +331,7 @@ Widget buildSomeonePostItem(PostModel model, context, index) => Card(
                         'Comments',
                         style: Theme.of(context)
                             .textTheme
-                            .caption!
+                            .bodySmall!
                             .copyWith(fontSize: 16),
                       )
                     ],
@@ -374,7 +374,7 @@ Widget buildSomeonePostItem(PostModel model, context, index) => Card(
                       'Write a Comment...',
                       style: Theme.of(context)
                           .textTheme
-                          .caption!
+                          .bodySmall!
                           .copyWith(fontSize: 16),
                     ),
                   ],

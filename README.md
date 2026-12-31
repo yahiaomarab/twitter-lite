@@ -32,7 +32,7 @@ flutter test
 
 ## Status
 
-Learning / archived project (2023). Not run in this pass: `pubspec.yaml` pins Dart `>=2.18.6 <3.0.0` with 2023-era Firebase/BLoC dependencies, so it needs a dependency/SDK modernisation (and its own Firebase project config) before it can build on current Flutter. No screenshot is shown because the app was not run.
+Learning / archived project (2023). Modernised and verified 2026-12-31 on current Flutter: Dart SDK constraint raised to `>=3.0.0 <4.0.0`, Firebase/BLoC and other dependencies bumped to current majors, removed TextTheme names migrated, `flutter analyze` reports 0 errors, the smoke test passes and the login screen was rendered and screenshot-verified locally. Running the full app still needs its own Firebase project config (`android/app/google-services.json` is committed in-repo — review/rotate it per Firebase practice).
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)

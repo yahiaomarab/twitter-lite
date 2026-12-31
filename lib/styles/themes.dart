@@ -24,22 +24,22 @@ ThemeData darkTheme = ThemeData(
       backgroundColor: Colors.black),
   primaryColor: Colors.white,
   textTheme: const TextTheme(
-    caption: TextStyle(
+    bodySmall: TextStyle(
         fontSize: 14,
         fontFamily: 'Myfont',
         color: Colors.white),
-    subtitle1: TextStyle(
+    titleMedium: TextStyle(
       fontSize: 20,
       fontFamily: 'Myfont',
     ),
-    bodyText1: TextStyle(
+    bodyLarge: TextStyle(
         fontSize: 20,
         fontFamily: 'Myfont',
         fontWeight: FontWeight.bold,
         color: Colors.white),
-    bodyText2: TextStyle(
+    bodyMedium: TextStyle(
         fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white),
-    subtitle2: TextStyle(
+    titleSmall: TextStyle(
         fontSize: 20,
         fontFamily: 'Myfont',
         fontWeight: FontWeight.bold,
@@ -91,17 +91,17 @@ ThemeData lightTheme = ThemeData(
         selectedItemColor: buttonsColor,
         elevation: 20),
     textTheme: const TextTheme(
-      bodyText1: TextStyle(
+      bodyLarge: TextStyle(
           fontSize: 17,
           height: 1.3,
           fontWeight: FontWeight.w800,
           color: Colors.black87),
-      subtitle2: TextStyle(
+      titleSmall: TextStyle(
           fontSize: 20,
           fontFamily: 'Myfont',
           fontWeight: FontWeight.bold,
           color: Colors.black),
-      caption: TextStyle(
+      bodySmall: TextStyle(
           fontSize: 14,
           fontFamily: 'Myfont',
           color: Colors.grey),

@@ -42,7 +42,7 @@ class AddCommentScreen extends StatelessWidget {
                     ),
                     Text(
                       'Yahia omar',
-                      style: Theme.of(context).textTheme.bodyText1,
+                      style: Theme.of(context).textTheme.bodyLarge,
                     ),
                   ],
                 ),
