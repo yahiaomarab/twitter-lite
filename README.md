@@ -32,8 +32,7 @@ flutter test
 
 ## Status
 
-Learning project (2023).
-
+Learning / archived project (2023). Not run in this pass: `pubspec.yaml` pins Dart `>=2.18.6 <3.0.0` with 2023-era Firebase/BLoC dependencies, so it needs a dependency/SDK modernisation (and its own Firebase project config) before it can build on current Flutter. No screenshot is shown because the app was not run.
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
